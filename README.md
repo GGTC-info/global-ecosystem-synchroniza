@@ -1,1 +1,1 @@
-# global-ecosystem-synchroniza
+# global-ecosystem-synchronizan
